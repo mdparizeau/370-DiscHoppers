@@ -4,4 +4,6 @@ As a player, I want only my current level to have glass exterior walls, so I can
 As a player, I don't want to see the tutorial text when switching between levels, so it only appears in the tutorial level.
 As a player, I want the timer to start when I cross the start line, so I control when my run starts.
 As a player, I want there to be a clear start and end wall (hitbox), so I know precisely when I start the run.
+As a player, I want there to be moveable obstacles, so I can see my momentum affect objects around me.
 
+As a player, I want there to be a menu when I complete the level, so I can click to choose what to do next.
