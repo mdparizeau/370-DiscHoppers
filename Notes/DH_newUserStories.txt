@@ -6,4 +6,6 @@ As a player, I want the timer to start when I cross the start line, so I control
 As a player, I want there to be a clear start and end wall (hitbox), so I know precisely when I start the run.
 As a player, I want there to be moveable obstacles, so I can see my momentum affect objects around me.
 
+**As a player, I want to hear when the platform deploys, so I know my manual activation worked
+As a player, I want there to be a sound for when I die, so the corresponding teleportation is justified.
 As a player, I want there to be a menu when I complete the level, so I can click to choose what to do next.
