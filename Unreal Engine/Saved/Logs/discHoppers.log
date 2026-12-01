@@ -4081,3 +4081,206 @@ Script Stack (2 frames) :
 [2026.12.01-01.15.18:386][142]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.01-01.15.18:386][142]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
 [2026.12.01-01.16.01:798][331]LogDerivedDataCache: C:/Users/Then2/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.01-01.17.33:950][360]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.01-01.17.33:958][360]LogContentBundle: [FirstPersonMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.01-01.17.33:958][360]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' started...
+[2026.12.01-01.17.33:959][360]LogWorldPartition: FSpatialHashSettings::UpdateSettings : UseAlignedGridLevels = 1, SnapNonAlignedGridLevelsToLowerLevels = 1, PlaceSmallActorsUsingLocation = 0, PlacePartitionActorsUsingLocation = 1
+[2026.12.01-01.17.33:959][360]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' took 1.813 ms (total: 47.829 ms)
+[2026.12.01-01.17.33:965][360]LogPlayLevel: [PlayLevel] Compiling BP_FirstPersonCharacter before play...
+[2026.12.01-01.17.34:149][360]LogUObjectHash: Compacting FUObjectHashTables data took   1.10ms
+[2026.12.01-01.17.34:162][360]LogPlayLevel: PlayLevel: Blueprint regeneration took 202 ms (1 blueprints)
+[2026.12.01-01.17.34:163][360]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.01-01.17.34:182][360]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.01-01.17.34:188][360]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 4.539 ms (total: 117.375 ms)
+[2026.12.01-01.17.34:188][360]LogPlayLevel: PIE: StaticDuplicateObject took: (0.024844s)
+[2026.12.01-01.17.34:188][360]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.024876s)
+[2026.12.01-01.17.34:210][360]LogUObjectHash: Compacting FUObjectHashTables data took   1.05ms
+[2026.12.01-01.17.34:211][360]LogChaosDD: Creating Chaos Debug Draw Scene for world FirstPersonMap
+[2026.12.01-01.17.34:214][360]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.01-01.17.34:214][360]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.01-01.17.34:214][360]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.01-01.17.34:214][360]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.01-01.17.34:219][360]LogWorldPartition: Display: WorldPartition initialize took 5.363 ms (total: 314.975 ms)
+[2026.12.01-01.17.34:219][360]LogPlayLevel: PIE: World Init took: (0.007409s)
+[2026.12.01-01.17.34:220][360]LogAudio: Display: Creating Audio Device:                 Id: 26, Scope: Unique, Realtime: True
+[2026.12.01-01.17.34:220][360]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-01.17.34:220][360]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-01.17.34:220][360]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-01.17.34:220][360]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-01.17.34:220][360]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-01.17.34:220][360]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-01.17.34:220][360]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-01.17.34:220][360]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-01.17.34:220][360]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-01.17.34:220][360]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-01.17.34:220][360]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-01.17.34:222][360]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-01.17.34:286][360]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2026.12.01-01.17.34:286][360]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-01.17.34:286][360]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-01.17.34:286][360]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-01.17.34:287][360]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=26
+[2026.12.01-01.17.34:287][360]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=26
+[2026.12.01-01.17.34:289][360]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=26
+[2026.12.01-01.17.34:289][360]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=26
+[2026.12.01-01.17.34:289][360]LogInit: FAudioDevice initialized with ID 26.
+[2026.12.01-01.17.34:289][360]LogAudio: Display: Audio Device (ID: 26) registered with world 'FirstPersonMap'.
+[2026.12.01-01.17.34:290][360]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 26
+[2026.12.01-01.17.34:294][360]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.01-01.17.34:302][360]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 60) at 2026.11.30-17.17.34
+[2026.12.01-01.17.34:302][360]LogWorld: Bringing up level for play took: 0.008559
+[2026.12.01-01.17.34:305][360]LogOnline: OSS: Created online subsystem instance for: :Context_35
+[2026.12.01-01.17.34:310][360]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.01-01.17.34:310][360]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-01.17.34:310][360]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.01-01.17.34:311][360]PIE: Server logged in
+[2026.12.01-01.17.34:312][360]PIE: Play in editor total start time 0.355 seconds.
+[2026.12.01-01.17.36:336][477]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.01-01.17.37:686][558]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.01-01.17.37:686][558]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.01-01.17.41:270][773]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] PAUSED
+[2026.12.01-01.17.41:270][773]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.01-01.17.41:270][773]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.01-01.17.41:270][773]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.01-01.17.42:786][864]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.01-01.17.43:970][935]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.01-01.17.45:086][  2]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.01-01.17.45:086][  2]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.01-01.17.49:557][270]LogBlueprintUserMessages: [BP_platformProjectile_C_0] JUMPING PLATFORM DEPLOYED
+[2026.12.01-01.17.52:705][457]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-01.17.52:705][457]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.01-01.17.52:705][457]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.17.52:708][457]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.17.52:708][457]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap
+[2026.12.01-01.17.52:709][457]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-01.17.52:714][457]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.17.52:740][457]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-01.17.52:740][457]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 26
+[2026.12.01-01.17.52:740][457]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=26, StreamState=4
+[2026.12.01-01.17.52:742][457]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=26, StreamState=2
+[2026.12.01-01.17.52:753][457]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.12.01-01.17.52:800][458]LogPlayLevel: Display: Destroying online subsystem :Context_35
+[2026.12.01-01.18.21:742][688]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2026.12.01-01.18.21:744][688]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Maps/FirstPersonMap' took 0.027
+[2026.12.01-01.20.16:680][ 33]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3957.798340
+[2026.12.01-01.20.17:681][ 36]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-01.20.17:681][ 36]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3958.464844, Update Interval: 317.329620
+[2026.12.01-01.26.08:388][ 88]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4309.510254
+[2026.12.01-01.26.09:388][ 91]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-01.26.09:388][ 91]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4310.176758, Update Interval: 349.053619
+[2026.12.01-01.28.22:514][490]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.12.01-01.28.22:515][490]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Maps/FirstPersonMap' took 0.038
+[2026.12.01-01.32.53:769][304]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 4714.904785
+[2026.12.01-01.32.54:771][307]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-01.32.54:771][307]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 4715.571777, Update Interval: 321.729797
+[2026.12.01-01.38.22:907][291]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.12.01-01.38.22:909][291]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Maps/FirstPersonMap' took 0.031
+[2026.12.01-01.38.47:484][365]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5068.625977
+[2026.12.01-01.38.48:483][368]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-01.38.48:483][369]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5069.292969, Update Interval: 315.842773
+[2026.12.01-01.44.56:204][471]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5437.356445
+[2026.12.01-01.44.57:204][474]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-01.44.57:204][474]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5438.023438, Update Interval: 343.029266
+[2026.12.01-01.48.23:329][ 92]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.12.01-01.48.23:331][ 92]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Maps/FirstPersonMap' took 0.032
+[2026.12.01-01.51.13:255][602]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5814.413086
+[2026.12.01-01.51.14:255][605]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-01.51.14:255][605]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5815.079102, Update Interval: 348.451172
+[2026.12.01-01.56.25:659][626]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2026.12.01-01.56.25:719][626]LogStall: Shutdown...
+[2026.12.01-01.56.25:719][626]LogStall: Shutdown complete.
+[2026.12.01-01.56.25:754][626]LogSlate: Window 'BP_FirstPersonCharacter' being destroyed
+[2026.12.01-01.56.25:769][626]LogWorld: UWorld::CleanupWorld for World_8, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.25:769][626]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.25:836][626]LogSlate: Window 'discHoppers - Unreal Editor' being destroyed
+[2026.12.01-01.56.26:001][626]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2026.12.01-01.56.26:016][626]Cmd: QUIT_EDITOR
+[2026.12.01-01.56.26:016][627]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.01-01.56.26:022][627]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.01-01.56.26:024][627]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.01-01.56.26:024][627]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.01-01.56.26:028][627]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:028][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:028][627]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap
+[2026.12.01-01.56.26:042][627]LogStylusInput: Shutting down StylusInput subsystem.
+[2026.12.01-01.56.26:042][627]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.01-01.56.26:043][627]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.01-01.56.26:049][627]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:049][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:052][627]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:052][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:056][627]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:056][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:059][627]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:059][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:062][627]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:062][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:064][627]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:064][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:068][627]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:068][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:071][627]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:071][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:075][627]LogWorld: UWorld::CleanupWorld for World_9, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-01.56.26:075][627]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-01.56.26:078][627]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.01-01.56.26:078][627]LogStudioTelemetry: Ended StudioTelemetry Session
+[2026.12.01-01.56.26:086][627]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.01-01.56.26:532][627]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2026.12.01-01.56.26:532][627]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.01-01.56.26:532][627]LogAudio: Display: Audio Device unregistered from world 'FirstPersonMap'.
+[2026.12.01-01.56.26:532][627]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.01-01.56.26:532][627]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=4
+[2026.12.01-01.56.26:534][627]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=2
+[2026.12.01-01.56.26:547][627]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.01-01.56.26:547][627]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.01-01.56.26:547][627]LogWindowsTextInputMethodSystem: Activated input method: English (United States) - (Keyboard).
+[2026.12.01-01.56.26:550][627]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.01-01.56.26:550][627]LogExit: Preparing to exit.
+[2026.12.01-01.56.26:596][627]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_null_above_selected_PY.add_null_above_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_all' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_x' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_y' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_z' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_scale' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_name_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:599][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:600][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:600][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:600][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/set_bone_reference_pose_PY.set_bone_reference_pose' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:600][627]LogPython: Display: Object '/ControlRig/Python/ControlRigWorkflows/workflow_fbik_import_ik_rig_PY.import_ik_rig_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.26:600][627]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.01-01.56.27:336][627]LogEditorDataStorage: Deinitializing
+[2026.12.01-01.56.27:541][627]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.01-01.56.27:581][627]LogExit: Editor shut down
+[2026.12.01-01.56.27:589][627]LogExit: Transaction tracking system shut down
+[2026.12.01-01.56.27:884][627]LogExit: Object subsystem successfully closed.
+[2026.12.01-01.56.27:970][627]LogShaderCompilers: Display: Shaders left to compile 0
+[2026.12.01-01.56.28:097][627]LogMemoryProfiler: Shutdown
+[2026.12.01-01.56.28:098][627]LogNetworkingProfiler: Shutdown
+[2026.12.01-01.56.28:098][627]LoadingProfiler: Shutdown
+[2026.12.01-01.56.28:098][627]LogTimingProfiler: Shutdown
+[2026.12.01-01.56.28:101][627]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.01-01.56.28:101][627]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.01-01.56.28:458][627]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.12.01-01.56.28:459][627]LogNFORDenoise: NFORDenoise function shutting down
+[2026.12.01-01.56.28:459][627]RenderDocPlugin: plugin has been unloaded.
+[2026.12.01-01.56.28:483][627]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.12.01-01.56.28:483][627]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B8FAAF8F1-4BB2-6DDA-9319-30824D9EE874%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=c939d85c4f0c26229af0349cf067cbb2%7C244beab2db2c465a8189ea7e74b0fdc5%7Ccfdc77b2-bc02-4220-a4ef-cb2077fcedbc&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.12.01-01.56.29:026][627]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.12.01-01.56.29:034][627]LogXGEController: Cleaning working directory: C:/Users/Then2/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2026.12.01-01.56.29:037][627]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetActorFactory id: 0
+[2026.12.01-01.56.29:037][627]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetSubObjectFactory id: 1
+[2026.12.01-01.56.29:037][627]LogPakFile: Destroying PakPlatformFile
+[2026.12.01-01.56.29:188][627]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.01-01.56.29:231][627]LogExit: Exiting.
+[2026.12.01-01.56.29:252][627]Log file closed, 11/30/26 17:56:29

@@ -1,0 +1,7 @@
+As a player, I want a different HDRI to display when I'm on different levels, so it feels like I'm in a different place.
+As a player, I want only my current level to have glass exterior walls, so I can see other levels but not inside them.
+
+As a player, I don't want to see the tutorial text when switching between levels, so it only appears in the tutorial level.
+As a player, I want the timer to start when I cross the start line, so I control when my run starts.
+As a player, I want there to be a clear start and end wall (hitbox), so I know precisely when I start the run.
+
