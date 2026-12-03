@@ -1,11 +1,45 @@
-As a player, I want a different HDRI to display when I'm on different levels, so it feels like I'm in a different place.
-As a player, I want only my current level to have glass exterior walls, so I can see other levels but not inside them.
+||= already in Trello (blue); *= in progress; **= completed
+Sprint 3
+||**As a player, I want a different HDRI to display when I'm on different levels, so it feels like I'm in a different place.
+||**As a player, I want only my current level to have glass exterior walls, so I can see other levels but not inside them.
 
-As a player, I don't want to see the tutorial text when switching between levels, so it only appears in the tutorial level.
-As a player, I want the timer to start when I cross the start line, so I control when my run starts.
-As a player, I want there to be a clear start and end wall (hitbox), so I know precisely when I start the run.
-As a player, I want there to be moveable obstacles, so I can see my momentum affect objects around me.
+Sprint 4- Sprint Goal: Create functional UI and level obstacles to create a demo for playtesting
+UNIQUE OBSTACLES
+||As a player, I want there to be moveable obstacles, so I can see my momentum affect objects around me.
+As a player, I want a unique obstacle of moveable cubes of varying weights, so I am rewarded for precision.
+As a player, I want a unique physical material that I can apply to walls and obstacles that kills me on contact, so I'm penalized for a lack of precision.
+As a player, I want a unique physical material that I can apply to walls and obstacles that has reduced friction that emulates an icy surface, so I can use it to chain movement.
+As a player, I want a glass wall that requires a certain speed from the player on collision, so either I gbreak through the glass or get stopped by that wall.
 
+UI & SAVES
+||As a player, I want to be able to read important UI information at different screen resolutions, so I can understand the game regardless of display size.
+||BF: As a player, I don't want to see the tutorial text when switching between levels, so it only appears in the tutorial level.
+||BF: As a player, I want the timer to start when I cross the start line, so I control when my run starts.
+||As a player, I want there to be a clear start and end wall (hitbox), so I know precisely when I start the run.
+||As a player, I want there to be moveable obstacles, so I can see my momentum affect objects around me.
+As a player, I want there to be a menu when I complete the level, so I can click to choose what to do next.
+||As a player, I want to see the current level name during gameplay, so I can know which stage I am playing.
+||As a player, I want to see clear visual markers for alternate pathing, so I can identify additional opportunities.
+||As a player, I want to recognize the intended direction through each stage, so I can navigate without getting lost.
+||As a player, I want to see which levels I have completed on the level selection menu, so I can track my progression.
+
+HDRIs, PROPs, & MATERIALS
+As a player, I want there to be a unique theme (through HDRI and materials) for the tutorial level, so I feel like I'm in a tutorial level
+As a player, I want there to be interesting props in and around the tutorial level, so I can feel how fast I'm going
+As a player, I want the first level to have a unique theme (through HDRI and materials), so it feels special and different from the others
+As a player, I want there to be interesting props in and around the first level, so I can feel how fast I'm going
+As a player, I want the second level to have a unique theme (through HDRI and materials), so it feels special and different from the others
+As a player, I want there to be interesting props in and around the second level, so I can feel how fast I'm going
+As a player, I want the third level to have a unique theme (through HDRI and materials), so it feels special and different from the others
+As a player, I want there to be interesting props in and around the third level, so I can feel how fast I'm going
+
+LEVEL 3
+||As a player, I want to play a more technical and close-quarters levels, so I can demonstrate my technical ability
+
+SFX/OST
 **As a player, I want to hear when the platform deploys, so I know my manual activation worked
 As a player, I want there to be a sound for when I die, so the corresponding teleportation is justified.
-As a player, I want there to be a menu when I complete the level, so I can click to choose what to do next.
+As a player, I want there to be a unique OST for the tutorial level, so it's more engaging.
+As a player, I want there to be a unique OST for the first level, so it's more engaging.
+As a player, I want there to be a unique OST for the second level, so it's more engaging.
+As a player, I want there to be a unique OST for the third level, so it's more engaging.
