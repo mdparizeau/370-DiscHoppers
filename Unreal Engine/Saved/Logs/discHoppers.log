@@ -1700,3 +1700,832 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.09-06.50.20:264][282]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_9
 [2026.12.09-06.50.21:346][374]LogSlate: Took 0.008143 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
 [2026.12.09-06.50.21:393][374]LogSlate: Took 0.013229 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.12.09-06.55.03:438][435]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 368.885834
+[2026.12.09-06.55.03:580][443]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.09-06.55.03:580][443]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 369.010864, Update Interval: 303.885620
+[2026.12.09-06.55.43:741][120]LogUObjectHash: Compacting FUObjectHashTables data took   1.83ms
+[2026.12.09-06.55.44:590][120]LogSlate: Window 'Save Content' being destroyed
+[2026.12.09-06.55.44:610][120]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-06.55.44:639][120]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.12.09-06.55.44:646][120]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter]
+[2026.12.09-06.55.44:646][120]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.12.09-06.55.44:817][120]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.12.09-06.55.44:818][120]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/BP_FirstPersonCharacter51F1BCBF4C8F6B22BA7187860652F730.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.12.09-06.55.44:828][120]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/TA/Z3H158Z6GAOET92IU1TXB2
+[2026.12.09-06.55.44:829][120]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Z3H158Z6GAOET92IU1TXB22E8F210B44037598408F9FA2116557A5.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/TA/Z3H158Z6GAOET92IU1TXB2.uasset'
+[2026.12.09-06.55.44:842][120]LogFileHelpers: InternalPromptForCheckoutAndSave took 232.113 ms (total: 2.96 sec)
+[2026.12.09-06.55.44:873][120]LogContentValidation: Display: Starting to validate 2 assets
+[2026.12.09-06.55.44:873][120]LogContentValidation: Enabled validators:
+[2026.12.09-06.55.44:873][120]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.09-06.55.44:873][120]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.09-06.55.44:874][120]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.09-06.55.44:874][120]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.09-06.55.44:874][120]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.09-06.55.44:874][120]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.09-06.55.44:899][120]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.12.09-06.55.44:899][120]AssetCheck: /Game/FirstPerson/Maps/FirstPersonMap Validating asset
+[2026.12.09-06.56.59:998][650]LogUObjectHash: Compacting FUObjectHashTables data took   1.59ms
+[2026.12.09-06.57.00:758][685]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-06.57.00:783][685]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.12.09-06.57.00:789][685]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter]
+[2026.12.09-06.57.00:789][685]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.12.09-06.57.00:906][685]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.12.09-06.57.00:906][685]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/BP_FirstPersonCharacterA31CBFAD4F23E33FCDE3EDB78398A185.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.12.09-06.57.00:914][685]LogFileHelpers: InternalPromptForCheckoutAndSave took 155.625 ms (total: 3.12 sec)
+[2026.12.09-06.57.00:950][685]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.09-06.57.00:950][685]LogContentValidation: Enabled validators:
+[2026.12.09-06.57.00:950][685]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.09-06.57.00:950][685]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.09-06.57.00:950][685]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.09-06.57.00:950][685]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.09-06.57.00:950][685]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.09-06.57.00:950][685]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.09-06.57.00:950][685]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.12.09-06.57.08:959][980]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.09-06.57.09:024][980]LogContentBundle: [FirstPersonMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.09-06.57.09:024][980]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' started...
+[2026.12.09-06.57.09:026][980]LogWorldPartition: FSpatialHashSettings::UpdateSettings : UseAlignedGridLevels = 1, SnapNonAlignedGridLevelsToLowerLevels = 1, PlaceSmallActorsUsingLocation = 0, PlacePartitionActorsUsingLocation = 1
+[2026.12.09-06.57.09:044][980]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' took 19.981 ms
+[2026.12.09-06.57.09:176][980]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.09-06.57.09:316][980]LogOnline: OSS: Created online subsystem instance for: NULL
+[2026.12.09-06.57.09:321][980]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+[2026.12.09-06.57.09:350][980]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-06.57.09:409][980]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.09-06.57.09:415][980]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 6.674 ms
+[2026.12.09-06.57.09:415][980]LogPlayLevel: PIE: StaticDuplicateObject took: (0.065015s)
+[2026.12.09-06.57.09:415][980]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.069708s)
+[2026.12.09-06.57.09:441][980]LogUObjectHash: Compacting FUObjectHashTables data took   1.55ms
+[2026.12.09-06.57.09:456][980]LogChaosDD: Creating Chaos Debug Draw Scene for world FirstPersonMap
+[2026.12.09-06.57.09:484][980]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.09-06.57.09:484][980]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.09-06.57.09:484][980]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.09-06.57.09:485][980]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.09-06.57.09:492][980]LogWorldPartition: Display: WorldPartition initialize took 7.857 ms (total: 749.639 ms)
+[2026.12.09-06.57.09:492][980]LogPlayLevel: PIE: World Init took: (0.035886s)
+[2026.12.09-06.57.09:509][980]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.12.09-06.57.09:509][980]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.09-06.57.09:509][980]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.09-06.57.09:509][980]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.09-06.57.09:509][980]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.09-06.57.09:509][980]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.09-06.57.09:509][980]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.09-06.57.09:509][980]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.09-06.57.09:509][980]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.09-06.57.09:509][980]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.09-06.57.09:509][980]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.09-06.57.09:509][980]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.09-06.57.09:511][980]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.09-06.57.09:540][980]LogAudioMixer: Display: Using Audio Hardware Device Speakers (G432 Gaming Headset)
+[2026.12.09-06.57.09:540][980]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.09-06.57.09:540][980]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.09-06.57.09:540][980]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.09-06.57.09:541][980]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2026.12.09-06.57.09:541][980]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.12.09-06.57.09:543][980]LogInit: FAudioDevice initialized with ID 2.
+[2026.12.09-06.57.09:543][980]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.12.09-06.57.09:543][980]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=2
+[2026.12.09-06.57.09:543][980]LogAudio: Display: Audio Device (ID: 2) registered with world 'FirstPersonMap'.
+[2026.12.09-06.57.09:543][980]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.09-06.57.09:613][980]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.09-06.57.09:630][980]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 0) at 2026.12.08-22.57.09
+[2026.12.09-06.57.09:639][980]LogWorld: Bringing up level for play took: 0.025626
+[2026.12.09-06.57.09:652][980]LogOnline: OSS: Created online subsystem instance for: :Context_11
+[2026.12.09-06.57.10:092][980]LogOutputDevice: Warning: 
+
+Script Stack (2 frames) :
+/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C.ExecuteUbergraph_BP_FirstPersonCharacter
+/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter_C.ReceiveBeginPlay
+
+[2026.12.09-06.57.10:292][980]LogStats: FPlatformStackWalk::StackWalkAndDump -  0.199 s
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: === Handled ensure: ===
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: 
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: Ensure condition failed: !InAnalogKey.IsValid() || InAnalogKey.IsAnalog()  [File:D:\build\++UE5\Sync\Engine\Source\Runtime\Slate\Private\Widgets\Layout\SScrollBox.cpp] [Line: 585] 
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: 
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: Stack: 
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffaa10563d7 UnrealEditor-Slate.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a05e894 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a10306f UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a10253e UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa99f8d3c4 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a01f11b UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a102722 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a10253e UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a0ec811 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a102722 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a10253e UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a0ac54a UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a0ed129 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a102722 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a10253e UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa99f8d3c4 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a01f11b UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a102722 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a10253e UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a0ec811 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a102722 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a10253e UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa99ea5502 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa99ea5c6f UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a0a888c UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa9a10b9b6 UnrealEditor-UMG.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabef16164 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf3056af UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf31ec14 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf322fd8 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf2f231c UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf2fc670 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf322b74 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf322fd8 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf32281c UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabef16164 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffabf320cb6 UnrealEditor-CoreUObject.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa2b634b61 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa2b5ee2a2 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa2cd3794a UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa2b5fff17 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa2dcab66f UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa2c478e91 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa2d9c3114 UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa2c3fcaac UnrealEditor-Engine.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa6e0e05b5 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa6e10d869 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa6e0e134c UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa6e129d06 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa6e12dfab UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa6e12d5ae UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa6d9a2795 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffa6e675956 UnrealEditor-UnrealEd.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ff7d9d59ce4 UnrealEditor.exe!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ff7d9d7e5ac UnrealEditor.exe!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ff7d9d7e6ba UnrealEditor.exe!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ff7d9d8209e UnrealEditor.exe!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ff7d9d94e44 UnrealEditor.exe!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ff7d9d980fa UnrealEditor.exe!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffb29987374 KERNEL32.DLL!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: [Callstack] 0x00007ffb2aa3cc91 ntdll.dll!UnknownFunction []
+[2026.12.09-06.57.10:292][980]LogOutputDevice: Error: 
+[2026.12.09-06.57.10:301][980]LogStats:                SubmitErrorReport -  0.000 s
+[2026.12.09-06.57.22:235][980]LogAudioMixer: Display: Attempt to swap audio render device to new device: '[System Default]', because: 'AudioMixerPlatformInterface. Timeout waiting for h/w.', force=1
+[2026.12.09-06.57.22:235][980]LogAudioMixer: Display: Attempt to swap audio render device to new device: '[System Default]', because: 'AudioMixerPlatformInterface. Timeout waiting for h/w.', force=1
+[2026.12.09-06.57.22:235][980]LogAudioMixer: Warning: AudioMixerPlatformInterface Timeout [11 Seconds] waiting for h/w. InstanceID=1
+[2026.12.09-06.57.22:235][980]LogAudioMixer: Warning: AudioMixerPlatformInterface Timeout [11 Seconds] waiting for h/w. InstanceID=2
+[2026.12.09-06.57.22:235][980]LogStats:                    SendNewReport - 11.935 s
+[2026.12.09-06.57.22:235][980]LogStats:             FDebug::EnsureFailed - 12.143 s
+[2026.12.09-06.57.22:267][980]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-06.57.22:267][980]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.09-06.57.22:267][980]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.09-06.57.22:316][980]PIE: Server logged in
+[2026.12.09-06.57.22:328][980]PIE: Play in editor total start time 13.342 seconds.
+[2026.12.09-06.57.23:043][980]LogAudioMixer: Display: FMixerPlatformXAudio2::PreDeviceSwap - Starting swap to [[System Default]]
+[2026.12.09-06.57.23:043][980]LogAudioMixer: Display: FMixerPlatformXAudio2::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2026.12.09-06.57.23:057][980]LogAudioMixer: Display: FMixerPlatformXAudio2::PerformDeviceSwap - AsyncTask Start. Because=AudioMixerPlatformInterface. Timeout waiting for h/w.
+[2026.12.09-06.57.23:057][980]LogAudioMixer: Display: FMixerPlatformXAudio2::PreDeviceSwap - Starting swap to [[System Default]]
+[2026.12.09-06.57.23:057][980]LogAudioMixer: Display: FMixerPlatformXAudio2::EnqueueAsyncDeviceSwap - enqueuing async device swap
+[2026.12.09-06.57.23:057][980]LogAudioMixer: Display: FMixerPlatformXAudio2::PerformDeviceSwap - AsyncTask Start. Because=AudioMixerPlatformInterface. Timeout waiting for h/w.
+[2026.12.09-06.57.23:210][981]LogAudioMixer: Display: FMixerPlatformXAudio2::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{12a5175a-4e78-4eca-86ee-a7955595170b}, Name=Speakers (G432 Gaming Headset)), Reason=AudioMixerPlatformInterface. Timeout waiting for h/w., InstanceID=1, DurationMS=15.30
+[2026.12.09-06.57.23:222][981]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=1
+[2026.12.09-06.57.23:222][981]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=1
+[2026.12.09-06.57.23:223][981]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=1
+[2026.12.09-06.57.23:224][981]LogAudioMixer: Display: FMixerPlatformXAudio2::PostDeviceSwap - successful Swap new Device is (NumChannels=2, SampleRate=48000, DeviceID={0.0.0.00000000}.{12a5175a-4e78-4eca-86ee-a7955595170b}, Name=Speakers (G432 Gaming Headset)), Reason=AudioMixerPlatformInterface. Timeout waiting for h/w., InstanceID=2, DurationMS=15.96
+[2026.12.09-06.57.23:224][981]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2026.12.09-06.57.23:224][981]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.12.09-06.57.23:226][981]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.12.09-06.57.24:780][154]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-06.57.25:895][285]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.09-06.57.25:895][285]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.09-06.57.28:120][532]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.28:213][533]LogBlueprintUserMessages: [BP_platformProjectile_C_0] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.29:345][662]LogBlueprintUserMessages: [BP_platformProjectile_C_1] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.29:436][673]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.31:240][889]LogBlueprintUserMessages: [BP_platformProjectile_C_2] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.31:289][895]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.32:507][ 41]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] Boost manually deployed
+[2026.12.09-06.57.32:824][ 79]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:316][134]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:348][138]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:365][140]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:373][141]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:382][142]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:390][143]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:399][144]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:406][145]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:415][146]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:423][147]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:431][148]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:440][149]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:448][150]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:456][151]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:464][152]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:473][153]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:481][154]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:490][155]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:498][156]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:506][157]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:515][158]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:523][159]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:909][205]LogBlueprintUserMessages: [BP_platformProjectile_C_4] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.33:917][206]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.33:942][209]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.35:693][419]LogBlueprintUserMessages: [BP_platformProjectile_C_5] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.35:710][421]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.37:451][630]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.37:476][633]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.37:508][635]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.37:525][637]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.38:403][742]LogBlueprintUserMessages: [BP_platformProjectile_C_6] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.38:411][743]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.38:578][763]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.39:152][832]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.39:996][931]LogBlueprintUserMessages: [BP_platformProjectile_C_7] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.39:996][931]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.41:732][139]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.42:074][180]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.42:540][236]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] death has been touched
+[2026.12.09-06.57.42:703][255]LogBlueprintUserMessages: [BP_platformProjectile_C_8] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.42:709][256]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.42:878][276]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.43:503][351]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.47:395][817]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.47:445][823]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.47:461][825]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] death has been touched
+[2026.12.09-06.57.49:449][ 63]LogBlueprintUserMessages: [BP_platformProjectile_C_9] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.49:457][ 64]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.51:267][281]LogBlueprintUserMessages: [BP_platformProjectile_C_10] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.51:309][286]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.53:268][521]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.53:276][522]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.53:276][522]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.53:817][587]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:135][625]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:159][628]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:167][629]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:176][630]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:184][631]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:193][632]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:201][633]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:209][634]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:217][635]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:226][636]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:234][637]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:243][638]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:251][639]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:259][640]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:267][641]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:276][642]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:284][643]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:294][644]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:302][645]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:452][663]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:522][671]LogBlueprintUserMessages: [BP_platformProjectile_C_11] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.54:523][671]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.54:851][710]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:067][736]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:101][740]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:110][741]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:117][742]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:126][743]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:135][744]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:143][745]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:803][824]LogBlueprintUserMessages: [BP_platformProjectile_C_12] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.55:819][826]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.55:827][827]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.58:181][109]LogBlueprintUserMessages: [BP_platformProjectile_C_13] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.57.58:182][109]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.57.59:646][266]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-06.57.59:662][266]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-06.57.59:693][266]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-06.57.59:707][266]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-06.57.59:718][266]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap
+[2026.12.09-06.57.59:802][266]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.09-06.57.59:809][266]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-06.57.59:846][266]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.09-06.57.59:882][266]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.09-06.57.59:901][266]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2, StreamState=4
+[2026.12.09-06.57.59:902][266]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2, StreamState=2
+[2026.12.09-06.57.59:911][266]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-06.58.00:005][266]LogUObjectHash: Compacting FUObjectHashTables data took   1.63ms
+[2026.12.09-06.58.00:068][267]LogPlayLevel: Display: Destroying online subsystem :Context_11
+[2026.12.09-06.58.04:604][728]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_10
+[2026.12.09-06.58.04:677][729]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_11
+[2026.12.09-06.58.10:942][363]Cmd: CAMERA ALIGN ACTIVEVIEWPORTONLY
+[2026.12.09-06.58.28:344][210]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.09-06.58.28:353][210]LogContentBundle: [FirstPersonMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.09-06.58.28:353][210]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' started...
+[2026.12.09-06.58.28:354][210]LogWorldPartition: FSpatialHashSettings::UpdateSettings : UseAlignedGridLevels = 1, SnapNonAlignedGridLevelsToLowerLevels = 1, PlaceSmallActorsUsingLocation = 0, PlacePartitionActorsUsingLocation = 1
+[2026.12.09-06.58.28:355][210]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' took 2.348 ms (total: 22.330 ms)
+[2026.12.09-06.58.28:355][210]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.09-06.58.28:381][210]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-06.58.28:408][210]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.09-06.58.28:414][210]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 6.630 ms (total: 13.305 ms)
+[2026.12.09-06.58.28:414][210]LogPlayLevel: PIE: StaticDuplicateObject took: (0.033817s)
+[2026.12.09-06.58.28:414][210]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.033848s)
+[2026.12.09-06.58.28:458][210]LogUObjectHash: Compacting FUObjectHashTables data took   1.44ms
+[2026.12.09-06.58.28:461][210]LogChaosDD: Creating Chaos Debug Draw Scene for world FirstPersonMap
+[2026.12.09-06.58.28:463][210]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.09-06.58.28:463][210]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.09-06.58.28:463][210]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.09-06.58.28:463][210]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.09-06.58.28:470][210]LogWorldPartition: Display: WorldPartition initialize took 7.596 ms (total: 757.235 ms)
+[2026.12.09-06.58.28:470][210]LogPlayLevel: PIE: World Init took: (0.009488s)
+[2026.12.09-06.58.28:471][210]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.12.09-06.58.28:471][210]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.09-06.58.28:471][210]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.09-06.58.28:471][210]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.09-06.58.28:471][210]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.09-06.58.28:471][210]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.09-06.58.28:471][210]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.09-06.58.28:471][210]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.09-06.58.28:471][210]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.09-06.58.28:471][210]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.09-06.58.28:471][210]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.09-06.58.28:471][210]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.09-06.58.28:473][210]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.09-06.58.28:500][210]LogAudioMixer: Display: Using Audio Hardware Device Speakers (G432 Gaming Headset)
+[2026.12.09-06.58.28:501][210]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.09-06.58.28:501][210]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.09-06.58.28:501][210]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.09-06.58.28:501][210]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2026.12.09-06.58.28:501][210]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.12.09-06.58.28:503][210]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.12.09-06.58.28:503][210]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2026.12.09-06.58.28:503][210]LogInit: FAudioDevice initialized with ID 3.
+[2026.12.09-06.58.28:503][210]LogAudio: Display: Audio Device (ID: 3) registered with world 'FirstPersonMap'.
+[2026.12.09-06.58.28:503][210]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.12.09-06.58.28:507][210]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.09-06.58.28:517][210]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 0) at 2026.12.08-22.58.28
+[2026.12.09-06.58.28:517][210]LogWorld: Bringing up level for play took: 0.010322
+[2026.12.09-06.58.28:519][210]LogOnline: OSS: Created online subsystem instance for: :Context_14
+[2026.12.09-06.58.28:524][210]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-06.58.28:524][210]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.09-06.58.28:524][210]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.09-06.58.28:525][210]PIE: Server logged in
+[2026.12.09-06.58.28:527][210]PIE: Play in editor total start time 0.174 seconds.
+[2026.12.09-06.58.29:296][293]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-06.58.29:948][369]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.09-06.58.29:948][369]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.09-06.58.32:518][675]LogBlueprintUserMessages: [BP_platformProjectile_C_0] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.58.32:735][701]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.33:543][798]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.34:204][877]LogBlueprintUserMessages: [BP_platformProjectile_C_1] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.58.34:314][890]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.36:277][125]LogBlueprintUserMessages: [BP_platformProjectile_C_2] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.58.36:285][126]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.37:353][254]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.37:361][255]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.37:694][295]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.38:637][408]LogBlueprintUserMessages: [BP_platformProjectile_C_3] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.58.38:653][410]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.40:309][602]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.40:418][615]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.40:643][642]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.42:419][854]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.42:901][911]LogBlueprintUserMessages: [BP_platformProjectile_C_4] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.58.42:901][911]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:379][965]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:489][978]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:497][979]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:505][980]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:514][981]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:522][982]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:530][983]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:538][984]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:547][985]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:555][986]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:564][987]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:571][988]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:580][989]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:588][990]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:596][991]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:605][992]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:613][993]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:622][994]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:629][995]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:638][996]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:646][997]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:655][998]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:663][999]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:671][  0]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:679][  1]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:688][  2]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:696][  3]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:705][  4]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:713][  5]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:721][  6]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:730][  7]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:738][  8]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:746][  9]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:754][ 10]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:763][ 11]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:771][ 12]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:779][ 13]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:787][ 14]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:796][ 15]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:804][ 16]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:813][ 17]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:821][ 18]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:829][ 19]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:838][ 20]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:846][ 21]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:855][ 22]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:863][ 23]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:871][ 24]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:880][ 25]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:888][ 26]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:897][ 27]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:904][ 28]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:913][ 29]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:921][ 30]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:930][ 31]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:938][ 32]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:947][ 33]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:954][ 34]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:963][ 35]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:972][ 36]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:979][ 37]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:988][ 38]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.43:996][ 39]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.44:004][ 40]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.44:013][ 41]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.44:240][ 67]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] Boost manually deployed
+[2026.12.09-06.58.44:330][ 77]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.45:201][178]LogBlueprintUserMessages: [BP_platformProjectile_C_6] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.58.45:201][178]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.46:688][355]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] Boost manually deployed
+[2026.12.09-06.58.46:856][375]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.47:723][478]LogBlueprintUserMessages: [BP_platformProjectile_C_8] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.58.47:723][478]LogBlueprintUserMessages: [WBP_HUD] Menu trigger
+[2026.12.09-06.58.47:733][479]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.48:081][520]LogBlueprintUserMessages: [BP_platformProjectile_C_9] JUMPING PLATFORM DEPLOYED
+[2026.12.09-06.58.48:125][525]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.48:217][536]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-06.58.48:217][536]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.09-06.58.48:217][536]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently -> NoCapture
+[2026.12.09-06.58.48:418][560]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-06.58.48:518][572]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] death has been touched
+[2026.12.09-06.58.49:551][696]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.09-06.58.49:551][696]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.09-06.58.51:081][873]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-06.58.51:081][873]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-06.58.51:081][873]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-06.58.51:083][873]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-06.58.51:083][873]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap
+[2026.12.09-06.58.51:085][873]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.09-06.58.51:092][873]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-06.58.51:114][873]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-06.58.51:115][873]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.12.09-06.58.51:116][873]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=4
+[2026.12.09-06.58.51:118][873]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=2
+[2026.12.09-06.58.51:126][873]LogUObjectHash: Compacting FUObjectHashTables data took   1.56ms
+[2026.12.09-06.58.51:235][874]LogPlayLevel: Display: Destroying online subsystem :Context_14
+[2026.12.09-07.00.09:847][772]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 675.296570
+[2026.12.09-07.00.10:847][775]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.09-07.00.10:847][775]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 675.963013, Update Interval: 332.826324
+[2026.12.09-07.01.01:234][926]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.12.09-07.01.01:251][926]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/TA/Z3H158Z6GAOET92IU1TXB2_Auto1
+[2026.12.09-07.01.01:251][926]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Z3H158Z6GAOET92IU1TXB2_Auto1009C4D9344EA60157A295D9D3585BB90.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/TA/Z3H158Z6GAOET92IU1TXB2_Auto1.uasset'
+[2026.12.09-07.01.01:258][926]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/EX/KO3FI2KPBS6X0GQK7WO2DT_Auto1
+[2026.12.09-07.01.01:259][926]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/KO3FI2KPBS6X0GQK7WO2DT_Auto157BD4412408BBA8C19421896C4C38E11.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/EX/KO3FI2KPBS6X0GQK7WO2DT_Auto1.uasset'
+[2026.12.09-07.01.01:271][926]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/A/7T/MMKDOVJJVL9Y2YNVBXULOD_Auto1
+[2026.12.09-07.01.01:271][926]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/MMKDOVJJVL9Y2YNVBXULOD_Auto1F92A2E9749116EEEAD8A1EB2814AEFA2.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/A/7T/MMKDOVJJVL9Y2YNVBXULOD_Auto1.uasset'
+[2026.12.09-07.01.01:279][926]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/3/X4/0K9Y3FYIW2MOOTQD6T0RDU_Auto1
+[2026.12.09-07.01.01:279][926]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/0K9Y3FYIW2MOOTQD6T0RDU_Auto16362EA6646867F94C828AAA092D11F3A.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/3/X4/0K9Y3FYIW2MOOTQD6T0RDU_Auto1.uasset'
+[2026.12.09-07.01.01:288][926]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/PQ/I9EOCZGC8KTV85RQI5V8MW_Auto1
+[2026.12.09-07.01.01:288][926]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/I9EOCZGC8KTV85RQI5V8MW_Auto1C42FCC4F4A0B34C3137C1F94BC1299E5.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/PQ/I9EOCZGC8KTV85RQI5V8MW_Auto1.uasset'
+[2026.12.09-07.01.01:296][926]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/HS/PN7F5QGW9EUF7Q92D38F2H_Auto1
+[2026.12.09-07.01.01:296][926]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/PN7F5QGW9EUF7Q92D38F2H_Auto13654BD7E48D45959FAE37BB26FD223D2.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/HS/PN7F5QGW9EUF7Q92D38F2H_Auto1.uasset'
+[2026.12.09-07.01.01:298][926]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Maps/FirstPersonMap' took 0.088
+[2026.12.09-07.01.01:298][926]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.088
+[2026.12.09-07.03.59:776][301]LogUObjectHash: Compacting FUObjectHashTables data took   1.88ms
+[2026.12.09-07.04.00:834][301]LogSlate: Window 'Save Content' being destroyed
+[2026.12.09-07.04.00:858][301]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-07.04.00:889][301]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.12.09-07.04.00:896][301]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter]
+[2026.12.09-07.04.00:896][301]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.12.09-07.04.01:015][301]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.12.09-07.04.01:016][301]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/BP_FirstPersonCharacterBA271A2749F645C75C24E7B50F99C9DD.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.12.09-07.04.01:027][301]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/TA/Z3H158Z6GAOET92IU1TXB2
+[2026.12.09-07.04.01:028][301]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Z3H158Z6GAOET92IU1TXB2A160C06441E8FB8DD0AF14A27D1B45F9.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/TA/Z3H158Z6GAOET92IU1TXB2.uasset'
+[2026.12.09-07.04.01:067][301]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/PQ/I9EOCZGC8KTV85RQI5V8MW
+[2026.12.09-07.04.01:067][301]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/I9EOCZGC8KTV85RQI5V8MW06526B474F1E6FAC8202F2B894412885.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/PQ/I9EOCZGC8KTV85RQI5V8MW.uasset'
+[2026.12.09-07.04.01:075][301]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/HS/PN7F5QGW9EUF7Q92D38F2H
+[2026.12.09-07.04.01:075][301]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/PN7F5QGW9EUF7Q92D38F2H0A29FFDB46723D4CBED102A6557E1F1A.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/8/HS/PN7F5QGW9EUF7Q92D38F2H.uasset'
+[2026.12.09-07.04.01:084][301]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/EX/KO3FI2KPBS6X0GQK7WO2DT
+[2026.12.09-07.04.01:084][301]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/KO3FI2KPBS6X0GQK7WO2DTF095C27940043C8A405B52A5B9914476.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/EX/KO3FI2KPBS6X0GQK7WO2DT.uasset'
+[2026.12.09-07.04.01:095][301]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/A/7T/MMKDOVJJVL9Y2YNVBXULOD
+[2026.12.09-07.04.01:095][301]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/MMKDOVJJVL9Y2YNVBXULOD01ABCE9E4942BF18990511A0431BFF56.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/A/7T/MMKDOVJJVL9Y2YNVBXULOD.uasset'
+[2026.12.09-07.04.01:103][301]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/3/X4/0K9Y3FYIW2MOOTQD6T0RDU
+[2026.12.09-07.04.01:103][301]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/0K9Y3FYIW2MOOTQD6T0RDU6CD8072646B1DABD1B5A53A80475A362.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/3/X4/0K9Y3FYIW2MOOTQD6T0RDU.uasset'
+[2026.12.09-07.04.01:114][301]LogFileHelpers: InternalPromptForCheckoutAndSave took 256.937 ms (total: 3.37 sec)
+[2026.12.09-07.04.01:145][301]LogContentValidation: Display: Starting to validate 7 assets
+[2026.12.09-07.04.01:145][301]LogContentValidation: Enabled validators:
+[2026.12.09-07.04.01:145][301]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.09-07.04.01:145][301]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.09-07.04.01:145][301]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.09-07.04.01:145][301]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.09-07.04.01:145][301]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.09-07.04.01:145][301]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.09-07.04.01:146][301]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.12.09-07.04.01:146][301]AssetCheck: /Game/FirstPerson/Maps/FirstPersonMap Validating asset
+[2026.12.09-07.04.01:236][301]LogSourceControl: Display: Uncontrolled Changelist persistency file saved C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.09-07.04.31:848][623]LogUObjectHash: Compacting FUObjectHashTables data took   1.68ms
+[2026.12.09-07.04.33:037][623]LogSlate: Window 'Save Content' being destroyed
+[2026.12.09-07.04.33:058][623]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-07.04.33:091][623]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.12.09-07.04.33:097][623]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter]
+[2026.12.09-07.04.33:097][623]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.12.09-07.04.33:214][623]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.12.09-07.04.33:215][623]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/BP_FirstPersonCharacter0FEA5BC941E9E301A9F03F928CBB043B.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.12.09-07.04.33:226][623]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/TA/Z3H158Z6GAOET92IU1TXB2
+[2026.12.09-07.04.33:227][623]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/Z3H158Z6GAOET92IU1TXB254A8BD454BA14BDEE99A8DA210585C4C.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/4/TA/Z3H158Z6GAOET92IU1TXB2.uasset'
+[2026.12.09-07.04.33:236][623]LogFileHelpers: InternalPromptForCheckoutAndSave took 176.898 ms (total: 3.55 sec)
+[2026.12.09-07.04.33:269][623]LogContentValidation: Display: Starting to validate 2 assets
+[2026.12.09-07.04.33:269][623]LogContentValidation: Enabled validators:
+[2026.12.09-07.04.33:269][623]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.09-07.04.33:269][623]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.09-07.04.33:269][623]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.09-07.04.33:269][623]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.09-07.04.33:269][623]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.09-07.04.33:269][623]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.09-07.04.33:269][623]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.12.09-07.04.33:270][623]AssetCheck: /Game/FirstPerson/Maps/FirstPersonMap Validating asset
+[2026.12.09-07.04.34:083][665]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.12.09-07.04.36:295][847]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.09-07.04.36:304][847]LogContentBundle: [FirstPersonMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.09-07.04.36:304][847]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' started...
+[2026.12.09-07.04.36:305][847]LogWorldPartition: FSpatialHashSettings::UpdateSettings : UseAlignedGridLevels = 1, SnapNonAlignedGridLevelsToLowerLevels = 1, PlaceSmallActorsUsingLocation = 0, PlacePartitionActorsUsingLocation = 1
+[2026.12.09-07.04.36:306][847]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' took 2.127 ms (total: 24.458 ms)
+[2026.12.09-07.04.36:306][847]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.09-07.04.36:330][847]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-07.04.36:357][847]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.09-07.04.36:363][847]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 6.596 ms (total: 19.902 ms)
+[2026.12.09-07.04.36:364][847]LogPlayLevel: PIE: StaticDuplicateObject took: (0.033856s)
+[2026.12.09-07.04.36:364][847]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.033888s)
+[2026.12.09-07.04.36:390][847]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2026.12.09-07.04.36:393][847]LogChaosDD: Creating Chaos Debug Draw Scene for world FirstPersonMap
+[2026.12.09-07.04.36:395][847]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.09-07.04.36:395][847]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.09-07.04.36:395][847]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.09-07.04.36:395][847]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.09-07.04.36:402][847]LogWorldPartition: Display: WorldPartition initialize took 7.665 ms (total: 764.901 ms)
+[2026.12.09-07.04.36:402][847]LogPlayLevel: PIE: World Init took: (0.009593s)
+[2026.12.09-07.04.36:403][847]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.12.09-07.04.36:403][847]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.09-07.04.36:403][847]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.09-07.04.36:403][847]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.09-07.04.36:403][847]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.09-07.04.36:403][847]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.09-07.04.36:403][847]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.09-07.04.36:403][847]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.09-07.04.36:403][847]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.09-07.04.36:403][847]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.09-07.04.36:403][847]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.09-07.04.36:403][847]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.09-07.04.36:405][847]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.09-07.04.36:433][847]LogAudioMixer: Display: Using Audio Hardware Device Speakers (G432 Gaming Headset)
+[2026.12.09-07.04.36:433][847]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.09-07.04.36:433][847]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.09-07.04.36:433][847]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.09-07.04.36:434][847]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2026.12.09-07.04.36:434][847]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.12.09-07.04.36:436][847]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.12.09-07.04.36:436][847]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2026.12.09-07.04.36:436][847]LogInit: FAudioDevice initialized with ID 4.
+[2026.12.09-07.04.36:436][847]LogAudio: Display: Audio Device (ID: 4) registered with world 'FirstPersonMap'.
+[2026.12.09-07.04.36:436][847]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2026.12.09-07.04.36:439][847]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.09-07.04.36:449][847]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 0) at 2026.12.08-23.04.36
+[2026.12.09-07.04.36:450][847]LogWorld: Bringing up level for play took: 0.009997
+[2026.12.09-07.04.36:452][847]LogOnline: OSS: Created online subsystem instance for: :Context_15
+[2026.12.09-07.04.36:457][847]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-07.04.36:457][847]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.09-07.04.36:457][847]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.09-07.04.36:458][847]PIE: Server logged in
+[2026.12.09-07.04.36:460][847]PIE: Play in editor total start time 0.156 seconds.
+[2026.12.09-07.04.37:292][938]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-07.04.38:069][ 29]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.09-07.04.38:069][ 29]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.09-07.04.39:611][211]LogBlueprintUserMessages: [BP_platformProjectile_C_0] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.04.39:641][214]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.40:541][322]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] Boost manually deployed
+[2026.12.09-07.04.41:025][380]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.41:551][442]LogBlueprintUserMessages: [BP_platformProjectile_C_2] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.04.41:559][443]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.43:264][647]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.43:305][652]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.43:314][653]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.43:322][654]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.43:330][655]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.43:339][656]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.43:347][657]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.44:185][757]LogBlueprintUserMessages: [BP_platformProjectile_C_3] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.04.44:193][758]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.45:862][957]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.04.46:031][974]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-07.04.46:031][974]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-07.04.46:031][974]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-07.04.46:034][974]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-07.04.46:034][974]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap
+[2026.12.09-07.04.46:035][974]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.09-07.04.46:042][974]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-07.04.46:067][974]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.09-07.04.46:067][974]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2026.12.09-07.04.46:067][974]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4, StreamState=4
+[2026.12.09-07.04.46:070][974]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4, StreamState=2
+[2026.12.09-07.04.46:073][974]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-07.04.46:078][974]LogUObjectHash: Compacting FUObjectHashTables data took   1.58ms
+[2026.12.09-07.04.46:131][975]LogPlayLevel: Display: Destroying online subsystem :Context_15
+[2026.12.09-07.05.12:026][732]LogUObjectHash: Compacting FUObjectHashTables data took   1.72ms
+[2026.12.09-07.05.13:001][732]LogSlate: Window 'Save Content' being destroyed
+[2026.12.09-07.05.13:024][732]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.09-07.05.13:061][732]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/E/40/69915OHJE51KQ8574G6TWO
+[2026.12.09-07.05.13:062][732]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/69915OHJE51KQ8574G6TWODD88868D45818BA3EE232382A1854B14.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/E/40/69915OHJE51KQ8574G6TWO.uasset'
+[2026.12.09-07.05.13:070][732]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/EX/KO3FI2KPBS6X0GQK7WO2DT
+[2026.12.09-07.05.13:071][732]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/KO3FI2KPBS6X0GQK7WO2DT453B42784140373FA5BC7F95F998858F.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/2/EX/KO3FI2KPBS6X0GQK7WO2DT.uasset'
+[2026.12.09-07.05.13:078][732]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/A/7T/MMKDOVJJVL9Y2YNVBXULOD
+[2026.12.09-07.05.13:079][732]LogSavePackage: Moving 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/MMKDOVJJVL9Y2YNVBXULOD94E15F0B4E4F143986DB5582B704A498.tmp' to 'C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Content/__ExternalActors__/FirstPerson/Maps/FirstPersonMap/A/7T/MMKDOVJJVL9Y2YNVBXULOD.uasset'
+[2026.12.09-07.05.13:088][732]LogFileHelpers: InternalPromptForCheckoutAndSave took 64.610 ms (total: 3.62 sec)
+[2026.12.09-07.05.13:116][732]LogContentValidation: Display: Starting to validate 3 assets
+[2026.12.09-07.05.13:116][732]LogContentValidation: Enabled validators:
+[2026.12.09-07.05.13:116][732]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.09-07.05.13:116][732]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.09-07.05.13:116][732]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.09-07.05.13:116][732]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.09-07.05.13:116][732]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.09-07.05.13:116][732]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.09-07.05.13:116][732]AssetCheck: /Game/FirstPerson/Maps/FirstPersonMap Validating asset
+[2026.12.09-07.05.13:141][732]LogSourceControl: Display: Uncontrolled Changelist persistency file saved C:/Users/Michael/OneDrive - student.palomar.edu/Documents/GitHub/370-DiscHoppers/Unreal Engine/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.09-07.05.50:542][570]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1015.994324
+[2026.12.09-07.05.51:542][573]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.09-07.05.51:542][573]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1016.660950, Update Interval: 308.747223
+[2026.12.09-07.10.56:676][837]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.09-07.10.56:688][837]LogContentBundle: [FirstPersonMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.09-07.10.56:688][837]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' started...
+[2026.12.09-07.10.56:689][837]LogWorldPartition: FSpatialHashSettings::UpdateSettings : UseAlignedGridLevels = 1, SnapNonAlignedGridLevelsToLowerLevels = 1, PlaceSmallActorsUsingLocation = 0, PlacePartitionActorsUsingLocation = 1
+[2026.12.09-07.10.56:690][837]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' took 2.071 ms (total: 26.530 ms)
+[2026.12.09-07.10.56:690][837]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.09-07.10.56:690][837]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-07.10.56:719][837]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.09-07.10.56:726][837]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 7.005 ms (total: 26.908 ms)
+[2026.12.09-07.10.56:726][837]LogPlayLevel: PIE: StaticDuplicateObject took: (0.035794s)
+[2026.12.09-07.10.56:726][837]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.035830s)
+[2026.12.09-07.10.56:755][837]LogUObjectHash: Compacting FUObjectHashTables data took   1.83ms
+[2026.12.09-07.10.56:756][837]LogChaosDD: Creating Chaos Debug Draw Scene for world FirstPersonMap
+[2026.12.09-07.10.56:758][837]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.09-07.10.56:758][837]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.09-07.10.56:758][837]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.09-07.10.56:758][837]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.09-07.10.56:766][837]LogWorldPartition: Display: WorldPartition initialize took 8.336 ms (total: 773.237 ms)
+[2026.12.09-07.10.56:766][837]LogPlayLevel: PIE: World Init took: (0.010510s)
+[2026.12.09-07.10.56:767][837]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.12.09-07.10.56:767][837]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.09-07.10.56:767][837]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.09-07.10.56:767][837]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.09-07.10.56:767][837]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.09-07.10.56:767][837]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.09-07.10.56:767][837]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.09-07.10.56:767][837]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.09-07.10.56:767][837]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.09-07.10.56:767][837]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.09-07.10.56:767][837]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.09-07.10.56:768][837]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.09-07.10.56:770][837]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.09-07.10.56:799][837]LogAudioMixer: Display: Using Audio Hardware Device Speakers (G432 Gaming Headset)
+[2026.12.09-07.10.56:800][837]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.09-07.10.56:800][837]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.09-07.10.56:800][837]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.09-07.10.56:800][837]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2026.12.09-07.10.56:800][837]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2026.12.09-07.10.56:804][837]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2026.12.09-07.10.56:804][837]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2026.12.09-07.10.56:804][837]LogInit: FAudioDevice initialized with ID 5.
+[2026.12.09-07.10.56:804][837]LogAudio: Display: Audio Device (ID: 5) registered with world 'FirstPersonMap'.
+[2026.12.09-07.10.56:804][837]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 5
+[2026.12.09-07.10.56:807][837]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.09-07.10.56:819][837]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 0) at 2026.12.08-23.10.56
+[2026.12.09-07.10.56:819][837]LogWorld: Bringing up level for play took: 0.011428
+[2026.12.09-07.10.56:821][837]LogOnline: OSS: Created online subsystem instance for: :Context_16
+[2026.12.09-07.10.56:827][837]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-07.10.56:827][837]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.09-07.10.56:827][837]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.09-07.10.56:828][837]PIE: Server logged in
+[2026.12.09-07.10.56:830][837]PIE: Play in editor total start time 0.143 seconds.
+[2026.12.09-07.10.57:787][929]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-07.10.58:689][ 31]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.09-07.10.58:689][ 31]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.09-07.11.01:141][285]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-07.11.01:141][285]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-07.11.01:142][285]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-07.11.01:144][285]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-07.11.01:145][285]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap
+[2026.12.09-07.11.01:146][285]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.09-07.11.01:153][285]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-07.11.01:179][285]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-07.11.01:180][285]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 5
+[2026.12.09-07.11.01:180][285]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5, StreamState=4
+[2026.12.09-07.11.01:182][285]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5, StreamState=2
+[2026.12.09-07.11.01:192][285]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
+[2026.12.09-07.11.01:330][286]LogPlayLevel: Display: Destroying online subsystem :Context_16
+[2026.12.09-07.11.12:129][581]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1337.580688
+[2026.12.09-07.11.13:130][584]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.09-07.11.13:130][584]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1338.247314, Update Interval: 339.020966
+[2026.12.09-07.11.23:494][857]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.09-07.11.23:504][857]LogContentBundle: [FirstPersonMap(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.09-07.11.23:504][857]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' started...
+[2026.12.09-07.11.23:505][857]LogWorldPartition: FSpatialHashSettings::UpdateSettings : UseAlignedGridLevels = 1, SnapNonAlignedGridLevelsToLowerLevels = 1, PlaceSmallActorsUsingLocation = 0, PlacePartitionActorsUsingLocation = 1
+[2026.12.09-07.11.23:506][857]LogWorldPartition: Display: GenerateStreaming for 'FirstPersonMap' took 1.985 ms (total: 28.515 ms)
+[2026.12.09-07.11.23:506][857]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.09-07.11.23:507][857]LogPlayLevel: Creating play world package: /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-07.11.23:535][857]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.09-07.11.23:542][857]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 6.811 ms (total: 33.719 ms)
+[2026.12.09-07.11.23:542][857]LogPlayLevel: PIE: StaticDuplicateObject took: (0.035250s)
+[2026.12.09-07.11.23:542][857]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Maps/FirstPersonMap.FirstPersonMap to /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap (0.035282s)
+[2026.12.09-07.11.23:568][857]LogUObjectHash: Compacting FUObjectHashTables data took   1.59ms
+[2026.12.09-07.11.23:570][857]LogChaosDD: Creating Chaos Debug Draw Scene for world FirstPersonMap
+[2026.12.09-07.11.23:572][857]LogWorldPartition: ULevel::OnLevelLoaded(FirstPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.09-07.11.23:572][857]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.09-07.11.23:572][857]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.09-07.11.23:572][857]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.09-07.11.23:580][857]LogWorldPartition: Display: WorldPartition initialize took 8.043 ms (total: 781.281 ms)
+[2026.12.09-07.11.23:580][857]LogPlayLevel: PIE: World Init took: (0.010477s)
+[2026.12.09-07.11.23:582][857]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.12.09-07.11.23:582][857]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.09-07.11.23:582][857]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.09-07.11.23:582][857]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.09-07.11.23:582][857]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.09-07.11.23:582][857]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.09-07.11.23:582][857]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.09-07.11.23:582][857]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.09-07.11.23:582][857]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.09-07.11.23:582][857]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.09-07.11.23:582][857]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.09-07.11.23:582][857]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.09-07.11.23:584][857]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.09-07.11.23:615][857]LogAudioMixer: Display: Using Audio Hardware Device Speakers (G432 Gaming Headset)
+[2026.12.09-07.11.23:616][857]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.09-07.11.23:616][857]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.09-07.11.23:616][857]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.09-07.11.23:616][857]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2026.12.09-07.11.23:616][857]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2026.12.09-07.11.23:620][857]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2026.12.09-07.11.23:620][857]LogInit: FAudioDevice initialized with ID 6.
+[2026.12.09-07.11.23:620][857]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2026.12.09-07.11.23:620][857]LogAudio: Display: Audio Device (ID: 6) registered with world 'FirstPersonMap'.
+[2026.12.09-07.11.23:620][857]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2026.12.09-07.11.23:624][857]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.09-07.11.23:635][857]LogWorld: Bringing World /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap up for play (max tick rate 0) at 2026.12.08-23.11.23
+[2026.12.09-07.11.23:636][857]LogWorld: Bringing up level for play took: 0.011641
+[2026.12.09-07.11.23:638][857]LogOnline: OSS: Created online subsystem instance for: :Context_17
+[2026.12.09-07.11.23:644][857]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-07.11.23:644][857]LogViewport: Display: Viewport MouseLockMode Changed, LockOnCapture -> DoNotLock
+[2026.12.09-07.11.23:644][857]LogViewport: Display: Viewport MouseCaptureMode Changed, CapturePermanently_IncludingInitialMouseDown -> NoCapture
+[2026.12.09-07.11.23:645][857]PIE: Server logged in
+[2026.12.09-07.11.23:647][857]PIE: Play in editor total start time 0.143 seconds.
+[2026.12.09-07.11.24:302][920]LogPlayerController: Error: InputMode:UIOnly - Attempting to focus Non-Focusable widget SObjectWidget [Widget.cpp(974)]!
+[2026.12.09-07.11.25:104][  7]LogViewport: Display: Viewport MouseLockMode Changed, DoNotLock -> LockOnCapture
+[2026.12.09-07.11.25:104][  7]LogViewport: Display: Viewport MouseCaptureMode Changed, NoCapture -> CapturePermanently
+[2026.12.09-07.11.27:423][251]LogBlueprintUserMessages: [BP_platformProjectile_C_0] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.11.27:436][252]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.29:104][430]LogBlueprintUserMessages: [BP_platformProjectile_C_1] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.11.29:126][432]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.29:897][514]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] Boost manually deployed
+[2026.12.09-07.11.30:341][564]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.30:733][605]LogBlueprintUserMessages: [BP_platformProjectile_C_3] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.11.30:734][605]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.32:085][751]LogBlueprintUserMessages: [BP_platformProjectile_C_4] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.11.32:094][752]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.34:823][ 51]LogBlueprintUserMessages: [BP_platformProjectile_C_5] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.11.34:824][ 51]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.36:821][265]LogBlueprintUserMessages: [BP_platformProjectile_C_6] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.11.36:832][266]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.38:431][435]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] Boost manually deployed
+[2026.12.09-07.11.38:665][461]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.39:728][574]LogBlueprintUserMessages: [BP_platformProjectile_C_8] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.11.39:729][574]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.40:895][698]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] Boost manually deployed
+[2026.12.09-07.11.41:198][732]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.41:769][792]LogBlueprintUserMessages: [BP_platformProjectile_C_10] JUMPING PLATFORM DEPLOYED
+[2026.12.09-07.11.41:770][792]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_UAID_D4939014B568CF1103_1520289216] default has been touched
+[2026.12.09-07.11.43:651][993]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-07.11.43:651][993]LogWorld: BeginTearingDown for /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap
+[2026.12.09-07.11.43:651][993]LogWorld: UWorld::CleanupWorld for FirstPersonMap, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-07.11.43:654][993]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-07.11.43:654][993]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Maps/UEDPIE_0_FirstPersonMap.FirstPersonMap
+[2026.12.09-07.11.43:656][993]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.09-07.11.43:664][993]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-07.11.43:689][993]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.09-07.11.43:691][993]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2026.12.09-07.11.43:691][993]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=4
+[2026.12.09-07.11.43:693][993]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=2
+[2026.12.09-07.11.43:702][993]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
+[2026.12.09-07.11.43:825][994]LogPlayLevel: Display: Destroying online subsystem :Context_17
+[2026.12.09-07.17.22:542][301]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1707.990723
+[2026.12.09-07.17.23:542][304]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.09-07.17.23:542][304]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1708.657349, Update Interval: 334.593353
+[2026.12.09-07.22.01:146][513]LogSlate: Window 'PM_Icy' being destroyed
+[2026.12.09-07.22.01:152][513]LogSlate: Window 'PM_Icy' being destroyed
+[2026.12.09-07.22.01:230][513]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-07.22.01:230][513]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-07.22.01:369][513]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.12.09-07.22.01:370][513]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.09-07.22.01:370][513]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.09-07.22.01:531][513]LogUObjectHash: Compacting FUObjectHashTables data took   1.61ms
